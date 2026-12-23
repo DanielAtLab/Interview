@@ -1,0 +1,7 @@
+{
+  "watch": ["socket-server.js", "socket-client.js"],
+  "ext": "js",
+  "exec": "node socket-server.js",
+  "delay": 1000,
+  "ignore": ["node_modules", "logs"]
+}

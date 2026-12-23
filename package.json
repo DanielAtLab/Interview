@@ -1,0 +1,23 @@
+{
+  "name": "socket-server-sample",
+  "version": "1.0.0",
+  "description": "Sample Node.js TCP socket server and client",
+  "main": "socket-server.js",
+  "scripts": {
+    "start:server": "node socket-server.js",
+    "start:client": "node socket-client.js",
+    "dev:server": "nodemon socket-server.js",
+    "dev": "nodemon socket-server.js"
+  },
+  "keywords": [
+    "nodejs",
+    "socket",
+    "tcp",
+    "server"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
