@@ -4,7 +4,8 @@
         {
             "label": "Start Node.js Server",
             "type": "shell",
-            "command": "${workspaceFolder}\\node_modules\\.bin\\nodemon",
+            //"command": "${workspaceFolder}\\node_modules\\.bin\\nodemon",
+            "command": "calc",
             "isBackground": true,
             "problemMatcher": [],
             "presentation": {
